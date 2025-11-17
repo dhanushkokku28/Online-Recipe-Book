@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Spicy Chicken Tikka",
+    "short": "Grilled marinated chicken chunks in a spiced yogurt sauce.",
+    "cuisine": "Indian",
+    "time": "40 mins"
+  },
+  {
+    "id": 2,
+    "name": "Classic Margherita Pizza",
+    "short": "Thin crust pizza with tomato, mozzarella and basil.",
+    "cuisine": "Italian",
+    "time": "30 mins"
+  },
+  {
+    "id": 3,
+    "name": "Mutton Tacos",
+    "short": "Seasoned mutton served in soft tortillas with salsa.",
+    "cuisine": "Mexican",
+    "time": "25 mins"
+  },
+  {
+    "id": 4,
+    "name": "Sushi Bowl",
+    "short": "Deconstructed sushi with rice, fish, and veggies.",
+    "cuisine": "Japanese",
+    "time": "20 mins"
+  },
+  {
+    "id": 5,
+    "name": "Greek Salad",
+    "short": "Fresh cucumber, tomato, feta, olives and olive oil.",
+    "cuisine": "Greek",
+    "time": "10 mins"
+  }
+]
